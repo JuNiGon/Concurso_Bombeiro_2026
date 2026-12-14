@@ -1,0 +1,12 @@
+{
+  "name": "trilha-soldado-cbmal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma de estudos para o concurso CBM/AL - Cargo 2: Soldado (QPBM/1)",
+  "scripts": {
+    "build": "sh build.sh",
+    "dev": "npx serve public",
+    "deploy:firebase": "npx firebase-tools deploy --only hosting",
+    "deploy:vercel": "npx vercel --prod"
+  }
+}
